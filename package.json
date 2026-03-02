@@ -1,0 +1,25 @@
+{
+  "name": "siliconflow-image",
+  "version": "1.0.0",
+  "description": "使用 SiliconFlow API 生成 AI 图像",
+  "main": "siliconflow-image.mjs",
+  "type": "module",
+  "scripts": {
+    "start": "node siliconflow-image.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "siliconflow",
+    "ai",
+    "image",
+    "generation",
+    "flux",
+    "kolors"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
